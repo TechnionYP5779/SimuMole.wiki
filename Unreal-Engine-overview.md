@@ -8,7 +8,7 @@ Although the engine is written in C++, there are plugins (which were created by 
 * The iteration time is very low, because of the option to update the C++ code of the engine while it running.
 * The ability to stop the engine entirely and check what's really happening with your data.
 * Programming and designing using UE4 is easy and connected (especially because of the visual scripting available).
-* UE4 is free to use with all its features. There is a cost of 5% for products that make more than 3000$ per quarter, which is irrelevant to us.
+* UE4 is free to use with all its features. There is a cost of 5% of profits for products that make more than 3000$ per quarter, which is irrelevant to us.
 * UE4 has Blueprint visual scripting which makes the designing easier and more visual. Moreover, we can program some behaviors and then use them easily with the visual scripting (=extend Blueprint).
   However, using Blueprint can make it's more difficult to track errors, and its compiler has less inspect-and-change capabilities than the C++ debugger.
 * Flexibility of the graphics. We can start small and then upgrade it easily at any time.
