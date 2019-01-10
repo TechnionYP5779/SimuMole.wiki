@@ -1,5 +1,5 @@
 The Unreal Engine is a game engine developed by Epic Games, which can be useful for other targets than games as well.
-The code of Unreal Engine is written in C++, and it can fully be seen by all users.
+The code of Unreal Engine is written in C++, and it can be fully seen by all users.
 The latest version of this engine is called Unreal Engine 4 (UE4), which was released in 2014.
 Although the engine is written in C++, there are plugins (which were created by the community) to bring Javascript and C# as scriptable languages to UE4.
 
