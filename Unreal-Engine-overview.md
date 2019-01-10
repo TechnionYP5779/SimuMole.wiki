@@ -3,7 +3,7 @@ The code of Unreal Engine is written in C++, and it can fully be seen by all use
 The latest version of this engine is called Unreal Engine 4 (UE4), which was released in 2014.
 Although the engine is written in C++, there are plugins (which were created by the community) to bring Javascript and C# as scriptable languages to UE4.
 
-# **PROS**
+### **PROS**
 * Direct access to the source code.
 * The iteration time is very low, because of the option to update the C++ code of the engine while it running.
 * The ability to stop the engine entirely and check what's really happening with your data.
@@ -16,7 +16,7 @@ Although the engine is written in C++, there are plugins (which were created by 
 * Good for teamwork.
 
 
-# **CONS**
+### **CONS**
 * There are complains about unfriendly tools.
 * Quite a bit of learning curve to understand best practice.
 * Forced to do things in UE4 way.
@@ -24,7 +24,7 @@ Although the engine is written in C++, there are plugins (which were created by 
 * Not suitable for small products.
 * We’ll be dealing with convoluted visual programming code at some point, even if we want pure C++ code (means without Blueprint).
 
-## **Conclusion**
+# **Conclusion**
 UE4 is really good for teams and the work can easily be divided. We can combine writing in C++ and using Blueprint to save time. The source code is available, which is always a gift for programmers. We can investigate the source code and change it if necessary for our needs.
 Seems good, but according to the community UE4 is not friendly for programmers, and takes time to learn how to use it. In addition, in our case, the use of this engine is not for a game but for a small product, and it seems that UE4 is usually for bigger products. One last thing is, that in UE4 we are defined to work in UE4 way.
 One more thing is that the programming will be mainly in C++, which can be seen as an advantage, drawback or both :).
