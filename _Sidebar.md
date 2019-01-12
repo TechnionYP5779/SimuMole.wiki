@@ -9,6 +9,7 @@
 	* GUI
 		* [QT framework][qt]
 		* [Electron framework][electron]
+                * [Java][java_gui]
 
 [home]: https://github.com/TechnionYP5779/SimuMole/wiki
 [meeting1]: https://github.com/TechnionYP5779/SimuMole/wiki/group-meeting-9.1.2019
@@ -17,3 +18,4 @@
 [qt]: https://github.com/TechnionYP5779/SimuMole/wiki/QT-overview
 [electron]: https://github.com/TechnionYP5779/SimuMole/wiki/Electron-overview
 [opengl]: https://github.com/TechnionYP5779/SimuMole/wiki/OpenGL
+[java_gui]: https://github.com/TechnionYP5779/SimuMole/wiki/Java-GUI
