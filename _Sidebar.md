@@ -4,6 +4,7 @@
 	* [group meeting 9.1.2019][meeting1]
 * Research
 	* Physical Engine
+		* [OpenGL][opengl]
 		* [Unreal Engine][UE4_overview]
 	* GUI
 		* [QT framework][qt]
@@ -15,3 +16,4 @@
 [UE4_overview]: https://github.com/TechnionYP5779/SimuMole/wiki/Unreal-Engine-overview
 [qt]: https://github.com/TechnionYP5779/SimuMole/wiki/QT-overview
 [electron]: https://github.com/TechnionYP5779/SimuMole/wiki/Electron-overview
+[opengl]: https://github.com/TechnionYP5779/SimuMole/wiki/OpenGL
