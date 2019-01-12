@@ -4,6 +4,7 @@ JavaFX allows us to create Java applications with a modern, hardware-accelerated
 ### Pros
 * All team members are already familiar with Java.
 * Can also be used for GUI development.
+* Can implement hardware acceleration (GPU).
 
 ### Cons
 * Not the first choice (neither second or third) for 3D applications, according to a Google search.
