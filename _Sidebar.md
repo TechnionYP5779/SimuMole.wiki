@@ -6,6 +6,7 @@
 	* Physical Engine
 		* [OpenGL][opengl]
 		* [Unreal Engine][UE4_overview]
+		* [JavaFX][javafx]
 	* GUI
 		* [QT framework][qt]
 		* [Electron framework][electron]
@@ -19,3 +20,4 @@
 [electron]: https://github.com/TechnionYP5779/SimuMole/wiki/Electron-overview
 [opengl]: https://github.com/TechnionYP5779/SimuMole/wiki/OpenGL
 [java_gui]: https://github.com/TechnionYP5779/SimuMole/wiki/Java-GUI
+[javafx]: https://github.com/TechnionYP5779/SimuMole/wiki/JavaFX
