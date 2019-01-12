@@ -11,7 +11,7 @@ OpenGL stands for Open Graphics Library, it is the premier environment for devel
 
 ### Cons
 * Cannot use it to create a GUI.
-* Doesn't include physics support.
+* Isn't actually a physics engine, just a graphics drawing API.
 * Will require additional development time to setup the rendering.
 * 3D objects will be have to be managed on a vector level, instead of an object level in code.
 
