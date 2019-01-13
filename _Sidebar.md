@@ -4,7 +4,6 @@
 	* [group meeting 9.1.2019][meeting1]
 * Research
 	* Physical Engine
-                 [Files][files]
 		* [OpenGL][opengl]
 		* [Unreal Engine][UE4_overview]
 		* [JavaFX][javafx]
@@ -13,6 +12,8 @@
 		* [QT framework][qt]
 		* [Electron framework][electron]
 		* [Java][java_gui]
+        *Client Contribution
+                * [Files][files]
 
 [home]: https://github.com/TechnionYP5779/SimuMole/wiki
 [meeting1]: https://github.com/TechnionYP5779/SimuMole/wiki/group-meeting-9.1.2019
