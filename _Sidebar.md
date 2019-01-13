@@ -7,8 +7,7 @@
 		* [OpenGL][opengl]
 		* [Unreal Engine][UE4_overview]
 		* [JavaFX][javafx]
-
-                * [Files from our client][files]
+                * [Files][files]
 	* GUI
 		* [QT framework][qt]
 		* [Electron framework][electron]
