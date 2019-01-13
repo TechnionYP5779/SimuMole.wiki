@@ -1,6 +1,6 @@
 # Team 6
 * [Home][home]
-* [Files][files]
+* [Files from our client][files]
 * Group Meetings
 	* [group meeting 9.1.2019][meeting1]
 * Research
