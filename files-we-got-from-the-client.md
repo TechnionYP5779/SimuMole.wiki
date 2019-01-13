@@ -1,6 +1,6 @@
 I talked with our client through the emil.
 
-She sent me two pdb files and 1 mol2 file (I will add them here) and wrote that this files can be opened by the USCF Cimera software. 
+She sent me two pdb files and 1 mol2 file and wrote that this files can be opened by the USCF Cimera software. 
 
 Each protein has his pdb file , that we can retrieve from this website : https://www.rcsb.org/ 
 
