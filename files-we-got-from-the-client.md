@@ -6,7 +6,7 @@ Each protein has his pdb file , that we can retrieve from this website : https:/
 
 In order to see a visualization of the protein in the Cimera, you can choose one of this option:
 
-1. donwload a pdb file from the website we already mentioned and do the following : File-> Open and then the pdb file you
+1. donwload a pdb file from the website we already mentioned and do the following : File-> Open and then choose the pdb file you
 got from the website
 
 2. figure out the pdb id of the protein , from this website or Wikipedia and do the following: File ->Fetch by ID and then insert the id in the text box near PDB.
