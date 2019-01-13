@@ -1,6 +1,7 @@
 # Team 6
 * [Home][home]
 * [Files from our client][files]
+* [Info needed from the Client]
 * Group Meetings
 	* [group meeting 9.1.2019][meeting1]
 * Research
@@ -26,3 +27,4 @@
 [java_gui]: https://github.com/TechnionYP5779/SimuMole/wiki/Java-GUI
 [javafx]: https://github.com/TechnionYP5779/SimuMole/wiki/JavaFX
 [unity]: https://github.com/TechnionYP5779/SimuMole/wiki/Unity-Engine-overview
+[Info needed from the Client]: https://github.com/TechnionYP5779/SimuMole/wiki/Information-needed-from-the-Client
