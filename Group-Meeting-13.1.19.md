@@ -9,5 +9,7 @@ We mentioned some things we need clarifying with our client (another page).
 We talked about tasks we need to do until the meeting with our client (which is dated on Wednesday 16.1.19) and opened appropriate issues.
 
 
+
 Participates: Whole team.
+
 Duration: 1 hour and a half
