@@ -10,5 +10,4 @@ We talked about tasks we need to do until the meeting with our client (which is 
 
 
 Participates: Whole team.
-
 Duration: 1 hour and a half
