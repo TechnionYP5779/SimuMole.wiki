@@ -11,7 +11,6 @@
 		* [Unreal Engine][UE4_overview]
 		* [JavaFX][javafx]
 		* [Unity][unity]
-
 	* GUI
 		* [QT framework][qt]
 		* [Electron framework][electron]
