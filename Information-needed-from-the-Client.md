@@ -7,3 +7,8 @@
 4. does she knows the formula for calculating the potential energy?
 
 5. is it OK to assume zero velocity in the beginning?
+
+***
+
+
+Answered, see https://github.com/TechnionYP5779/SimuMole/wiki/Group-Meeting-16.1-Summary-(With-Client)
