@@ -2,6 +2,7 @@
 * [Home][home]
 * [Files from our client][files]
 * [Info needed from the Client]
+* [Loading PDB files into Unity][unity_pdb]
 * Group Meetings
 	* [group meeting 9.1.2019][meeting1]
 	* [group meeting 13.1.2019][meeting2]
@@ -37,3 +38,4 @@
 [Info needed from the Client]: https://github.com/TechnionYP5779/SimuMole/wiki/Information-needed-from-the-Client
 [unity_getting_started]: https://github.com/TechnionYP5779/SimuMole/wiki/Unity:-Getting-Started
 [rider_getting_started]: https://github.com/TechnionYP5779/SimuMole/wiki/Rider:-Getting-Started
+[unity_pdb]: https://github.com/TechnionYP5779/SimuMole/wiki/Unity---loading-a-PDB-(Protein-Data-Bank)-file-as-asset
