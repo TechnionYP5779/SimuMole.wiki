@@ -5,7 +5,7 @@
 * Group Meetings
 	* [group meeting 9.1.2019][meeting1]
 	* [group meeting 13.1.2019][meeting2]
-        * [group meeting 16.1.2019 with Client][meeting3]
+     * [group meeting 16.1.2019 with Client][meeting3]
 * Research
 	* Physical Engine
 		* [OpenGL][opengl]
