@@ -5,6 +5,7 @@
 * Group Meetings
 	* [group meeting 9.1.2019][meeting1]
 	* [group meeting 13.1.2019][meeting2]
+        * [group meeting 16.1.2019 with Client][meeting3]
 * Research
 	* Physical Engine
 		* [OpenGL][opengl]
@@ -24,6 +25,7 @@
 [home]: https://github.com/TechnionYP5779/SimuMole/wiki
 [meeting1]: https://github.com/TechnionYP5779/SimuMole/wiki/group-meeting-9.1.2019
 [meeting2]: https://github.com/TechnionYP5779/SimuMole/wiki/Group-Meeting-13.1.19
+[meeting3]: https://github.com/TechnionYP5779/SimuMole/wiki/Group-Meeting-16.1-Summary-(With-Client)
 [files]: https://github.com/TechnionYP5779/SimuMole/wiki/files-we-got-from-the-client
 [UE4_overview]: https://github.com/TechnionYP5779/SimuMole/wiki/Unreal-Engine-overview
 [qt]: https://github.com/TechnionYP5779/SimuMole/wiki/QT-overview
