@@ -39,4 +39,4 @@ In step 1.5 select PDB instead of X3D, result:
 
 # Other Option 
 Using code from: https://github.com/bam93/UnityMol-Releases , under ParsePDB
-Provided by a free software license - we can use and modify (as long as we provide a credit)
+Provided by a free software license - we can use and modify it (as long as we provide a credit)
