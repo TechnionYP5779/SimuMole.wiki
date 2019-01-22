@@ -37,6 +37,6 @@ Search "atom" and check the box labeled Import - Export: Atomic Blender - PBD
 In step 1.5 select PDB instead of X3D, result:
 ![](https://i.imgur.com/aqjmNqF.png)
 
-#Other Option 
+# Other Option 
 Using code from: https://github.com/bam93/UnityMol-Releases , under ParsePDB
 Provided by a free software license - we can use and modify (as long as we provide a credit)
