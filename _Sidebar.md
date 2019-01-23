@@ -1,7 +1,8 @@
 # Team 6
-* [Home][home]
 * [Files from our client][files]
 * [MD algorithm][algo]
+* [Home][home]
+
 * [PDB files][pdb]
 * [Info needed from the Client]
 * [Loading PDB files into Unity][unity_pdb]
