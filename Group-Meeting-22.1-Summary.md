@@ -7,7 +7,7 @@ We mainly discussed the end details of what we will show Boaz tommorow:
 - We plan to use the mass center of the molecule to calculate the molecule's movement.
 
 - Elizabete moved the information she wrote regarding the algorithm a word file, to the wiki, which you can find here: 
-https://github.com/TechnionYP5779/SimuMole/wiki/Molecular-dynamics-simulation-algorithm:
+
 
 - We are still missing information regarding potential energy, this is the only missing information we need to implement the algorithm.
 
