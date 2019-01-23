@@ -1,6 +1,6 @@
 # Team 6
 * [Home][home]
-* [Filse from client] [files]
+* [Files from client][files]
 * [Info needed from the Client]
 * [Loading PDB files into Unity][unity_pdb]
 * Group Meetings
