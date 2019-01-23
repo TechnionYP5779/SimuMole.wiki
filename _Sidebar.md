@@ -1,6 +1,7 @@
 # Team 6
 * [Home][home]
 * [Files from client][files]
+* [PDB files][files]
 * [algorithm][algo]
 * [Info needed from the Client]
 * [Loading PDB files into Unity][unity_pdb]
@@ -27,6 +28,7 @@
 
 [home]: https://github.com/TechnionYP5779/SimuMole/wiki
 [algo]:https://github.com/TechnionYP5779/SimuMole/wiki/Molecular-dynamics-simulation-algorithm:
+[files]:https://github.com/TechnionYP5779/SimuMole/wiki/Pdb-file:
 [meeting1]: https://github.com/TechnionYP5779/SimuMole/wiki/group-meeting-9.1.2019
 [meeting2]: https://github.com/TechnionYP5779/SimuMole/wiki/Group-Meeting-13.1.19
 [meeting3]: https://github.com/TechnionYP5779/SimuMole/wiki/Group-Meeting-16.1-Summary-(With-Client)
