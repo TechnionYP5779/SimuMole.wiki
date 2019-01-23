@@ -1,6 +1,6 @@
 We mainly discussed the end details of what we will show Boaz tommorow:
 
-- Ilanit created a pdf file elaborating on the subjects we will talk tomorrow, we gone through it and she will convert it to ppt by tomorrow, which you can find here: (insert link).
+- Ilanit created a pdf file elaborating on the subjects we will talk tomorrow, we gone through it and she will convert it to ppt by tomorrow, which you can find here: [link](https://drive.google.com/drive/u/0/folders/1_wMe2miurP_PORwMxkTKkLCYMFD2kV5z).
 
 - We discussed how use the algorithm with Unity.
 
