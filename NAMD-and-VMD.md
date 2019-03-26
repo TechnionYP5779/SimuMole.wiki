@@ -58,7 +58,6 @@ In order to run MD simulation, NAMD uses mainly the following kind of files:
 
 # Example: Simulation of protein BSAP
 * BSAP is the enzyme molecule determined by the client (it consists of approximately 3100 atoms).
-* All the files mention in the following tutorial appears in this [folder](todo).
 
 ### Step 1: Delete unwanted atoms
 1. Open VMD. 
