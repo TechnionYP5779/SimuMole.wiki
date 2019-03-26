@@ -24,6 +24,7 @@
 		* [Electron framework][electron]
 		* [Java][java_gui]
 	* MD software package
+		* [Desmond MD][Desmond MD]
 		* [NAMD and VMD][NAMD and VMD]
 		* [OpenMM][openMM]
 * Technologies
@@ -57,3 +58,4 @@
 [unity_pdb]: https://github.com/TechnionYP5779/SimuMole/wiki/Unity---loading-a-PDB-(Protein-Data-Bank)-file-as-asset
 [NAMD and VMD]: https://github.com/TechnionYP5779/SimuMole/wiki/NAMD-and-VMD
 [openMM]: https://github.com/TechnionYP5779/SimuMole/wiki/openMM
+[Desmond MD]: https://github.com/TechnionYP5779/SimuMole/wiki/Desmond-MD
