@@ -24,6 +24,7 @@
 		* [Java][java_gui]
 	* MD software package
 		* [NAMD and VMD][NAMD and VMD]
+		* [OpenMM][openMM]
 * Technologies
  	* [Unity][unity_getting_started]
  	* [Rider][rider_getting_started]
@@ -52,3 +53,4 @@
 [rider_getting_started]: https://github.com/TechnionYP5779/SimuMole/wiki/Rider:-Getting-Started
 [unity_pdb]: https://github.com/TechnionYP5779/SimuMole/wiki/Unity---loading-a-PDB-(Protein-Data-Bank)-file-as-asset
 [NAMD and VMD]: https://github.com/TechnionYP5779/SimuMole/wiki/NAMD-and-VMD
+[openMM]: https://github.com/TechnionYP5779/SimuMole/wiki/openMM
