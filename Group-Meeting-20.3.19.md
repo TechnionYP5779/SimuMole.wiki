@@ -3,6 +3,7 @@ First meeting of the semester - planning out the next week
 
 ### Participants
 Team: Eyal, Ilanit, Or, Nitzan, Idan, Michael 
+
 Supervisor: Boaz
 
 ### Duration 
