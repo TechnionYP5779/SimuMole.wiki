@@ -9,7 +9,7 @@ forces. in use with all other capabilities using the provided OpenMM API it can 
 
 <br/>   
 the simulation output is a text file describing results (no visual) by parameters  
-but it can be visualized using programs like [VDM](http://www.ks.uiuc.edu/Research/vmd/) and [PyMol](https://pymol.org/)
+but it can be visualized using programs like [VMD](http://www.ks.uiuc.edu/Research/vmd/) and [PyMol](https://pymol.org/)
 
 ## Usage
 It can be used as a python, C or C++ library as a part of our project. it is meant to run on both CPU and GPU to achieve better performance. 
