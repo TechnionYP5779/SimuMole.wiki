@@ -130,4 +130,4 @@ Click `Edit` → `Ensemble` and Select the two options there. Click `Edit` and f
 <img src="https://user-images.githubusercontent.com/37686204/54989526-68614b80-4fc1-11e9-97d2-9a1237ee935f.gif" width=600x600>
 
 ### Notes: 
-* These are the necessary steps to create a simulation, but there are other optional steps, such as adding ions in step 3, equilibration of the water molecules around the protein molecule step 4, and more.
+* These are the necessary steps to create a simulation, but there are other optional steps, such as adding ions in step 3, equilibration of the water molecules around the protein molecule in step 4, and more.
