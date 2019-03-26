@@ -28,7 +28,7 @@
 		* [NAMD and VMD][NAMD and VMD]
 		* [OpenMM][openMM]
 		* [Amber Tools][Amber Tools]
-                * [GROMACS] [GROMACS]
+                * [GROMACS][GROMACS]
 * Technologies
  	* [Unity][unity_getting_started]
  	* [Rider][rider_getting_started]
