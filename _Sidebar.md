@@ -29,6 +29,7 @@
 		* [OpenMM][openMM]
 		* [Amber Tools][Amber Tools]
 		* [GROMACS][GROMACS]
+		* [CHARMM][CHARMM]
 * Technologies
  	* [Unity][unity_getting_started]
  	* [Rider][rider_getting_started]
@@ -63,3 +64,4 @@
 [Desmond MD]: https://github.com/TechnionYP5779/SimuMole/wiki/Desmond-MD
 [Amber Tools]: https://github.com/TechnionYP5779/SimuMole/wiki/Amber-Tools
 [GROMACS]: https://github.com/TechnionYP5779/SimuMole/wiki/GROMACS
+[CHARMM]: https://github.com/TechnionYP5779/SimuMole/wiki/CHARMM
