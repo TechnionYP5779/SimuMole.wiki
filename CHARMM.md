@@ -19,8 +19,8 @@ CHARMM can produce some files that can be input into other programs for visualiz
 
 ## Conclusion
 
-I am not sure how relevant this software to us. It is possible to build a wrapper in C# to get wanted calculations from CHARMM (The man {https://aurelien.latitude77.org/projects/wrappers/PyCHARMM.CharmmWrapper.html} [here] did it years ago in python and java, but I didn't found the code though, only the API), but I am not sure the possibility of it.
+I am not sure how relevant this software to us. It is possible to build a wrapper in C# to get wanted calculations from CHARMM (The man [here](https://aurelien.latitude77.org/projects/wrappers/PyCHARMM.CharmmWrapper.html) did it years ago in python and java, but I didn't found the code though, only the API), but I am not sure the possibility of it.
 
-A tutorial can be found {https://www.charmmtutorial.org/index.php/CHARMM_Tutorial} [here], I read some of it to get a better understanding of CHARMM, but due to lack of knowledge in chemistry, my understanding of how CHARMM works was little.
+A tutorial can be found [here](https://www.charmmtutorial.org/index.php/CHARMM_Tutorial), I read some of it to get a better understanding of CHARMM, but due to lack of knowledge in chemistry, my understanding of how CHARMM works was little.
 
 
