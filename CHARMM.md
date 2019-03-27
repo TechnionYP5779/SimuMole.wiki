@@ -6,9 +6,9 @@ CHARMM (Chemistry at Harvard Macromolecular Mechanics) is a molecular simulation
 
 CHARMM is a command line program that runs on UNIX and UNIX-like systems (e.g., Linux) but not in windows (unless we run it via the CYGWIN emulation layer).
 In Linux, for example,  we can run the command-line (The charmm executable reads input from standard input and writes to standard output by default): charmm -i filename.inp -o filename.out, where:
-- charmm is the program name
-- filename.inp is a text file contains the CHARMM commands
-- filename.out is the log file for the run, which can be controlled so we can get the values for temperature, energy pressure, etc.
+-charmm is the program name
+-filename.inp is a text file contains the CHARMM commands
+-filename.out is the log file for the run, which can be controlled so we can get the values for temperature, energy pressure, etc.
 There is an option to pass more parameters in the command-line which can be accessed within the input script. 
 As mentioned above, all interactions in CHARMM is done via text commands, mostly written in pre-written scripts (filename.inp). The ordering of commands is limited only by the data required by the command.
 CHARMM can produce some files that can be input into other programs for visualization or analysis (like VMD).
