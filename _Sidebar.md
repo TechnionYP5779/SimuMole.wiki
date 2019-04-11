@@ -16,6 +16,7 @@
      * [group meeting 18.03.2019][meeting6]
      * [group meeting 20.03.2019][meeting7]
      * [group meeting 01.04.2019][meeting8]
+     * [group meeting 11.04.2019][meeting9]
 * Research
 	* Physical Engine
 		* [OpenGL][opengl]
