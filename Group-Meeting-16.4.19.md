@@ -6,7 +6,7 @@
 
 * We discussed our progress in the last week.
 
-* We observed our code and ran what we have so far with two PDBs. We encountered two problems in the running:
+* We observed our code and ran what we have so far with two PDBs. We encountered two problems in the running and tried to solve them:
 	1. Pymol wasn't closing after the fetching of the two PDB files.
 	2. We got an error while running the OpenMM script that says the protein is lacking 3 atoms of hydrogen.
 
